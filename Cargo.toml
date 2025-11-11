@@ -29,8 +29,9 @@ members = [
     "examples/helloworld-myplat",
     "examples/httpclient",
     "examples/httpserver",
-    "examples/httpserver",
     "examples/shell",
+
+    "case0"
 ]
 
 [workspace.package]

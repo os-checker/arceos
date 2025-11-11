@@ -946,6 +946,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "case0"
+version = "0.2.0"
+dependencies = [
+ "axstd",
+]
+
+[[package]]
 name = "cc"
 version = "1.2.33"
 source = "registry+https://github.com/rust-lang/crates.io-index"

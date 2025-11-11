@@ -1,4 +1,4 @@
-FROM rust:slim
+FROM docker.io/library/rust
 
 RUN echo /etc/apt/sources.list << deb http://apt.llvm.org/bookworm/ llvm-toolchain-bookworm main
 RUN wget -qO- https://apt.llvm.org/llvm-snapshot.gpg.key | tee /etc/apt/trusted.gpg.d/apt.llvm.org.asc
@@ -37,3 +37,5 @@ RUN rm -rf qemu-9.2.4 qemu-9.2.4.tar.xz
 
 ENV PATH="/x86_64-linux-musl-cross/bin:/aarch64-linux-musl-cross/bin:/riscv64-linux-musl-cross/bin:/loongarch64-linux-musl-cross/bin:$PATH"
 ENV PATH="/qemu-bin-9.2.4/bin:$PATH"
+
+RUN apt-get update && apt-get install -y fish vim colorized-logs

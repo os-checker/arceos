@@ -1,0 +1,260 @@
+    Updating git repository `https://github.com/arceos-org/allocator.git`
+    Updating crates.io index
+    Updating git repository `https://github.com/arceos-org/axdriver_crates.git`
+    Updating git repository `https://github.com/rafalh/rust-fatfs`
+    Updating git repository `https://github.com/rcore-os/smoltcp.git`
+    Updating git repository `https://github.com/arceos-org/slab_allocator.git`
+    Updating git repository `https://github.com/lhw2002426/bcm2835-sdhci.git`
+    Updating git repository `https://github.com/elliott10/fxmac_rs.git`
+    Updating git repository `https://github.com/KuangjuX/ixgbe-driver.git`
+    Updating git repository `https://github.com/rcore-os/smoltcp.git`
+ Downloading crates ...
+  Downloaded axfs_vfs v0.1.2
+  Downloaded arm_pl011 v0.1.0
+  Downloaded aarch64-cpu v9.4.0
+  Downloaded loongArch64 v0.2.5
+  Downloaded heapless v0.8.0
+  Downloaded arm_pl031 v0.2.1
+  Downloaded anstream v0.6.20
+  Downloaded axplat-macros v0.1.0
+  Downloaded hashbrown v0.15.5
+  Downloaded bitflags v2.9.2
+  Downloaded axsched v0.3.0
+  Downloaded axconfig-macros v0.2.0
+  Downloaded axplat-aarch64-bsta1000b v0.2.0
+  Downloaded anstyle-wincon v3.0.10
+  Downloaded android_system_properties v0.1.5
+  Downloaded axplat-aarch64-peripherals v0.2.0
+  Downloaded bitmaps v3.2.1
+  Downloaded axcpu v0.2.2
+  Downloaded bit_field v0.10.2
+  Downloaded atomic-polyfill v1.0.3
+  Downloaded axplat-riscv64-qemu-virt v0.2.0
+  Downloaded axplat-loongarch64-qemu-virt v0.2.0
+  Downloaded glob v0.3.3
+  Downloaded bindgen v0.72.0
+  Downloaded sbi-spec v0.0.7
+  Downloaded linked_list_r4l v0.2.1
+  Downloaded bitmap-allocator v0.2.0
+  Downloaded axplat-aarch64-phytium-pi v0.2.0
+  Downloaded lock_api v0.4.13
+  Downloaded android-tzdata v0.1.1
+  Downloaded linkme v0.3.33
+  Downloaded page_table_multiarch v0.5.5
+  Downloaded core-foundation-sys v0.8.7
+  Downloaded memchr v2.7.5
+  Downloaded itertools v0.13.0
+  Downloaded winnow v0.7.12
+  Downloaded volatile v0.4.6
+  Downloaded ppv-lite86 v0.2.21
+  Downloaded percpu_macros v0.2.0
+  Downloaded percpu v0.2.0
+  Downloaded riscv v0.14.0
+  Downloaded rand_core v0.9.3
+  Downloaded tock-registers v0.8.1
+  Downloaded volatile v0.2.7
+  Downloaded volatile v0.3.0
+  Downloaded virtio-drivers v0.7.4
+  Downloaded windows-link v0.1.3
+  Downloaded zerocopy-derive v0.7.35
+  Downloaded x86_rtc v0.1.1
+  Downloaded windows-result v0.3.4
+  Downloaded scopeguard v1.2.0
+  Downloaded wasm-bindgen-macro-support v0.2.100
+  Downloaded prettyplease v0.2.37
+  Downloaded quote v1.0.40
+  Downloaded proc-macro2 v1.0.101
+  Downloaded wasm-bindgen-macro v0.2.100
+  Downloaded windows_aarch64_msvc v0.53.0
+  Downloaded rlsf v0.2.1
+  Downloaded rustc-hash v2.1.1
+  Downloaded x2apic v0.5.0
+  Downloaded spin v0.10.0
+  Downloaded r-efi v5.3.0
+  Downloaded spin v0.9.8
+  Downloaded riscv_goldfish v0.1.1
+  Downloaded syn v2.0.106
+  Downloaded memory_set v0.4.0
+  Downloaded wasi v0.14.2+wasi-0.2.4
+  Downloaded riscv-pac v0.2.0
+  Downloaded windows_x86_64_msvc v0.53.0
+  Downloaded windows_x86_64_gnu v0.53.0
+  Downloaded riscv-macros v0.2.0
+  Downloaded ns16550a v0.5.0
+  Downloaded wit-bindgen-rt v0.39.0
+  Downloaded wasm-bindgen-shared v0.2.100
+  Downloaded windows_aarch64_gnullvm v0.53.0
+  Downloaded semver v1.0.26
+  Downloaded windows_i686_gnu v0.53.0
+  Downloaded wasm-bindgen-backend v0.2.100
+  Downloaded windows-sys v0.60.2
+  Downloaded wasm-bindgen v0.2.100
+  Downloaded thiserror-impl v2.0.16
+  Downloaded thiserror v2.0.16
+  Downloaded page_table_entry v0.5.5
+  Downloaded nom v7.1.3
+  Downloaded windows_i686_gnullvm v0.53.0
+  Downloaded once_cell_polyfill v1.70.1
+  Downloaded once_cell v1.21.3
+  Downloaded unicode-width v0.1.14
+  Downloaded tock-registers v0.9.0
+  Downloaded timer_list v0.1.0
+  Downloaded syn v1.0.109
+  Downloaded rustversion v1.0.22
+  Downloaded proc-macro-error-attr2 v2.0.0
+  Downloaded zerocopy-derive v0.8.26
+  Downloaded x86_64 v0.15.2
+  Downloaded windows_i686_msvc v0.53.0
+  Downloaded windows-targets v0.53.3
+  Downloaded windows-strings v0.4.2
+  Downloaded svgbobdoc v0.3.0
+  Downloaded sbi-rt v0.0.3
+  Downloaded rand v0.9.2
+  Downloaded unicode-ident v1.0.18
+  Downloaded uart_16550 v0.4.0
+  Downloaded rand_chacha v0.9.0
+  Downloaded proc-macro-error2 v2.0.1
+  Downloaded zerocopy v0.8.26
+  Downloaded zerocopy v0.7.35
+  Downloaded windows_x86_64_gnullvm v0.53.0
+  Downloaded windows-core v0.61.2
+  Downloaded windows-interface v0.59.1
+  Downloaded windows-implement v0.60.0
+  Downloaded regex-automata v0.4.9
+  Downloaded regex-syntax v0.8.5
+  Downloaded regex v1.11.1
+  Downloaded shlex v1.3.0
+  Downloaded static_assertions v1.1.0
+  Downloaded stable_deref_trait v1.2.0
+  Downloaded raw-cpuid v11.5.0
+  Downloaded raw-cpuid v10.7.0
+  Downloaded paste v1.0.15
+  Downloaded multiboot v0.8.0
+  Downloaded minimal-lexical v0.2.1
+  Downloaded libc v0.2.175
+  Downloaded kernel_guard v0.1.2
+  Downloaded heapless v0.9.1
+  Downloaded heapless v0.7.17
+  Downloaded enum_dispatch v0.3.13
+  Downloaded defmt v1.0.1
+  Downloaded clap_builder v4.5.44
+  Downloaded clap v4.5.45
+  Downloaded clang-sys v1.8.1
+  Downloaded chrono v0.4.41
+  Downloaded cc v1.2.33
+  Downloaded cap_access v0.1.0
+  Downloaded bumpalo v3.19.0
+  Downloaded buddy_system_allocator v0.10.0
+  Downloaded lazyinit v0.2.2
+  Downloaded hash32 v0.2.1
+  Downloaded getrandom v0.3.3
+  Downloaded flatten_objects v0.2.4
+  Downloaded embedded-hal v1.0.0
+  Downloaded either v1.15.0
+  Downloaded defmt-parser v1.0.0
+  Downloaded defmt-macros v1.0.1
+  Downloaded defmt v0.3.100
+  Downloaded ctor_bare_macros v0.2.1
+  Downloaded ctor_bare v0.2.1
+  Downloaded cpumask v0.1.0
+  Downloaded x86 v0.52.0
+  Downloaded memory_addr v0.4.0
+  Downloaded core_detect v1.0.0
+  Downloaded const-str v0.6.4
+  Downloaded const-default v1.0.0
+  Downloaded clap_lex v0.7.5
+  Downloaded clap_derive v4.5.45
+  Downloaded cfg-if v1.0.3
+  Downloaded cexpr v0.6.0
+  Downloaded byteorder v1.5.0
+  Downloaded libloading v0.8.8
+  Downloaded lazy_static v1.5.0
+  Downloaded kspin v0.1.1
+  Downloaded is_terminal_polyfill v1.70.1
+  Downloaded indexmap v2.10.0
+  Downloaded iana-time-zone-haiku v0.1.2
+  Downloaded iana-time-zone v0.1.63
+  Downloaded int_ratio v0.1.2
+  Downloaded hash32 v0.3.1
+  Downloaded handler_table v0.1.2
+  Downloaded crate_interface v0.1.4
+  Downloaded managed v0.8.0
+  Downloaded log v0.4.21
+  Downloaded js-sys v0.3.77
+  Downloaded dw_apb_uart v0.1.0
+  Downloaded bitflags v1.3.2
+  Downloaded axplat-x86-pc v0.2.0
+  Downloaded axplat v0.2.0
+  Downloaded axfs_devfs v0.1.2
+  Downloaded base64 v0.13.1
+  Downloaded axplat-aarch64-qemu-virt v0.2.0
+  Downloaded bit v0.1.1
+  Downloaded axio v0.1.1
+  Downloaded axplat-aarch64-raspi v0.2.0
+  Downloaded axfs_ramfs v0.1.2
+  Downloaded arm-gic-driver v0.15.5
+  Downloaded critical-section v1.2.0
+  Downloaded axerrno v0.1.0
+  Downloaded anstyle v1.0.11
+  Downloaded aho-corasick v1.1.3
+  Downloaded linkme-impl v0.3.33
+  Downloaded aarch64-cpu v10.0.0
+axconfig-gen configs/defconfig.toml /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/axplat-x86-pc-0.2.0/axconfig.toml  -w arch=x86_64 -w platform=x86-pc -o "/arceos/.axconfig.toml" -c "/arceos/.axconfig.toml"
+    Building App: case0, Arch: x86_64, Platform: x86-pc, App type: rust
+cargo -C case0 build -Z unstable-options --target x86_64-unknown-none --target-dir /arceos/target --release  --features "axstd/defplat axstd/log-level-warn"
+warning: unreachable statement
+  --> case0/src/main.rs:14:5
+   |
+13 |     let v3 = process::exit(v2);
+   |              ----------------- any code following this expression is unreachable
+14 |     let v4 = -109;
+   |     ^^^^^^^^^^^^^^ unreachable statement
+   |
+   = note: `#[warn(unreachable_code)]` on by default
+
+warning: calls to `std::mem::drop` with a reference instead of an owned value does nothing
+  --> case0/src/main.rs:22:5
+   |
+22 |     drop(v9);
+   |     ^^^^^--^
+   |          |
+   |          argument has type `&mut Stdin`
+   |
+   = note: `#[warn(dropping_references)]` on by default
+help: use `let _ = ...` to ignore the expression or result
+   |
+22 -     drop(v9);
+22 +     let _ = v9;
+   |
+
+warning: `case0` (bin "case0") generated 2 warnings
+    Finished `release` profile [optimized] target(s) in 0.08s
+rust-objcopy --binary-architecture=x86_64 case0/case0_x86-pc.elf --strip-all -O binary case0/case0_x86-pc.bin
+    Running on qemu...
+qemu-system-x86_64 -m 128M -smp 1 -machine q35 -kernel case0/case0_x86-pc.elf -nographic
+SeaBIOS (version rel-1.16.3-0-ga6ed6b701f0a-prebuilt.qemu.org)
+
+
+iPXE (http://ipxe.org) 00:02.0 CA00 PCI2.10 PnP PMM+06FD0BF0+06F30BF0 CA00
+Press Ctrl-B to configure iPXE (PCI 00:02.0)...                                                                               
+
+
+Booting from ROM..TSC frequency: 4000 MHz
+
+       d8888                            .d88888b.   .d8888b.
+      d88888                           d88P" "Y88b d88P  Y88b
+     d88P888                           888     888 Y88b.
+    d88P 888 888d888  .d8888b  .d88b.  888     888  "Y888b.
+   d88P  888 888P"   d88P"    d8P  Y8b 888     888     "Y88b.
+  d88P   888 888     888      88888888 888     888       "888
+ d8888888888 888     Y88b.    Y8b.     Y88b. .d88P Y88b  d88P
+d88P     888 888      "Y8888P  "Y8888   "Y88888P"   "Y8888P"
+
+arch = x86_64
+platform = x86-pc
+target = x86_64-unknown-none
+build_mode = release
+log_level = warn
+smp = 1
+
+Case0 🎉
